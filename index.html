@@ -1,0 +1,2131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Bombana Soluções</title>
+  <meta name="description" content="Bombana Soluções Agro &amp; Pet — distribuição de cercas elétricas rurais com qualidade, tecnologia e suporte técnico. Eletrificadores, isoladores, ferrão de choque e mais." />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="Bombana Soluções Agro e Pet Ltda" />
+  <meta name="language" content="pt-BR" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Bombana Soluções" />
+  <meta property="og:description" content="Soluções completas para o campo. Distribuição de cercas elétricas rurais com qualidade, tecnologia e suporte técnico." />
+  <meta property="og:image" content="Captura_de_tela_de_2026-04-22_10-32-20-removebg-preview.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="Bombana Soluções" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Bombana Soluções" />
+  <meta name="twitter:description" content="Soluções completas para o campo. Distribuição de cercas elétricas rurais." />
+  <meta name="twitter:image" content="Captura_de_tela_de_2026-04-22_10-32-20-removebg-preview.png" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="Captura_de_tela_de_2026-04-22_10-32-40-removebg-preview.png" />
+  <link rel="apple-touch-icon" href="Captura_de_tela_de_2026-04-22_10-32-20-removebg-preview.png" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;0,900;1,700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ===== VARIABLES ===== */
+    :root {
+      --orange:       #F5920A;
+      --orange-dark:  #D97D08;
+      --orange-light: #FFB13A;
+      --orange-faint: rgba(245,146,10,0.12);
+      --black:        #191919;
+      --dark:         #232323;
+      --dark2:        #2D2D2D;
+      --white:        #FFFFFF;
+      --off-white:    #F7F6F2;
+      --gray-border:  #E5E4E0;
+      --gray-text:    #666360;
+      --font-display: 'Barlow Condensed', sans-serif;
+      --font-body:    'Barlow', sans-serif;
+      --radius:       6px;
+      --shadow-card:  0 4px 24px rgba(0,0,0,0.08);
+      --shadow-dark:  0 8px 48px rgba(0,0,0,0.28);
+    }
+
+    /* ===== RESET ===== */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body {
+      font-family: var(--font-body);
+      color: var(--black);
+      background: var(--white);
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+    img { max-width: 100%; display: block; }
+    a { text-decoration: none; color: inherit; }
+    ul { list-style: none; }
+    button { border: none; background: none; cursor: pointer; font: inherit; }
+
+    /* ===== LAYOUT ===== */
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+
+    /* ===== HEADER ===== */
+    #site-header {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 1000;
+      background: rgba(25, 25, 25, 0.96);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 2px solid var(--orange);
+      transition: box-shadow 0.3s;
+    }
+    #site-header.scrolled {
+      box-shadow: 0 4px 32px rgba(0,0,0,0.45);
+    }
+
+    .header-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 2rem;
+      height: 70px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .header-logo img {
+      height: 46px;
+      width: auto;
+      border-radius: 12px;
+    }
+
+    .header-nav ul {
+      display: flex;
+      gap: 2.25rem;
+      align-items: center;
+    }
+
+    .header-nav a {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 0.95rem;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.82);
+      transition: color 0.2s;
+      position: relative;
+      padding-bottom: 2px;
+    }
+    .header-nav a::after {
+      content: '';
+      position: absolute;
+      bottom: -3px; left: 0; right: 0;
+      height: 2px;
+      background: var(--orange);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.25s ease;
+    }
+    .header-nav a:hover { color: var(--orange); }
+    .header-nav a:hover::after { transform: scaleX(1); }
+
+    .nav-cta {
+      background: var(--orange) !important;
+      color: var(--black) !important;
+      padding: 0.45rem 1.2rem;
+      border-radius: var(--radius);
+      font-weight: 800 !important;
+      transition: background 0.2s, transform 0.15s !important;
+    }
+    .nav-cta:hover {
+      background: var(--orange-dark) !important;
+      transform: translateY(-1px);
+    }
+    .nav-cta::after { display: none !important; }
+
+    /* Hamburger */
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      justify-content: center;
+      gap: 5px;
+      width: 36px; height: 36px;
+    }
+    .hamburger span {
+      display: block;
+      width: 24px; height: 2px;
+      background: var(--white);
+      transition: all 0.3s ease;
+    }
+    .hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .hamburger.open span:nth-child(2) { opacity: 0; transform: scaleX(0); }
+    .hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    /* Mobile nav */
+    .mobile-nav {
+      display: none;
+      position: fixed;
+      top: 72px; left: 0; right: 0;
+      background: var(--black);
+      border-bottom: 2px solid var(--orange);
+      z-index: 999;
+      padding: 1.25rem 1.5rem 1.5rem;
+      flex-direction: column;
+      gap: 0;
+    }
+    .mobile-nav.open { display: flex; }
+    .mobile-nav a {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1.15rem;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.85);
+      padding: 0.85rem 0;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+      transition: color 0.2s;
+    }
+    .mobile-nav a:last-child { border-bottom: none; color: var(--orange); }
+    .mobile-nav a:hover { color: var(--orange); }
+
+    /* ===== HERO ===== */
+    #hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      background: var(--black);
+      padding-top: 70px;
+    }
+
+    .hero-bg-img {
+      position: absolute;
+      inset: 0;
+      background-image: url('Bombana%20Solues%20Agro%20e%20Pet%20Ltda_midias/midia_1.jpg');
+      background-size: cover;
+      background-position: center 40%;
+      opacity: 0.55;
+      transform: scale(1.04);
+      animation: slowZoom 14s ease-in-out infinite alternate;
+    }
+    @keyframes slowZoom {
+      from { transform: scale(1.04); }
+      to   { transform: scale(1.10); }
+    }
+
+    .hero-gradient {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        125deg,
+        rgba(25,25,25,0.82) 0%,
+        rgba(25,25,25,0.60) 50%,
+        rgba(25,25,25,0.30) 100%
+      );
+    }
+
+    /* Diagonal accent shape */
+    .hero-accent {
+      position: absolute;
+      right: 0; top: 0; bottom: 0;
+      width: 48%;
+      background: linear-gradient(135deg, transparent 0%, rgba(245,146,10,0.06) 100%);
+      clip-path: polygon(20% 0%, 100% 0%, 100% 100%, 0% 100%);
+      pointer-events: none;
+    }
+
+    /* Orange vertical bar */
+    .hero-bar {
+      position: absolute;
+      left: 0; top: 0; bottom: 0;
+      width: 4px;
+      background: var(--orange);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      padding: 5rem 0 5rem;
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 0.85rem;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--orange);
+      margin-bottom: 1.25rem;
+      opacity: 0;
+      animation: fadeUp 0.7s 0.2s ease forwards;
+    }
+    .hero-eyebrow::before {
+      content: '';
+      width: 36px; height: 2px;
+      background: var(--orange);
+      flex-shrink: 0;
+    }
+
+    #hero h1 {
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: clamp(4.5rem, 11vw, 9.5rem);
+      line-height: 0.88;
+      letter-spacing: -0.02em;
+      text-transform: uppercase;
+      color: var(--white);
+      margin-bottom: 1.75rem;
+      opacity: 0;
+      animation: fadeUp 0.8s 0.4s ease forwards;
+    }
+    #hero h1 em {
+      font-style: normal;
+      color: var(--orange);
+      display: block;
+    }
+
+    .hero-desc {
+      font-size: clamp(1rem, 2.2vw, 1.25rem);
+      font-weight: 400;
+      line-height: 1.7;
+      color: rgba(255,255,255,0.7);
+      max-width: 500px;
+      margin-bottom: 2.75rem;
+      opacity: 0;
+      animation: fadeUp 0.8s 0.6s ease forwards;
+    }
+
+    .hero-btns {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      opacity: 0;
+      animation: fadeUp 0.8s 0.8s ease forwards;
+    }
+
+    /* Hero bottom stats */
+    .hero-stats {
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      z-index: 2;
+      background: rgba(0,0,0,0.55);
+      border-top: 1px solid rgba(255,255,255,0.08);
+      opacity: 0;
+      animation: fadeUp 0.8s 1s ease forwards;
+    }
+    .hero-stats-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 2rem;
+      display: flex;
+      align-items: stretch;
+    }
+    .hero-stat {
+      flex: 1;
+      padding: 1.25rem 2rem;
+      border-right: 1px solid rgba(255,255,255,0.08);
+      display: flex;
+      flex-direction: column;
+      gap: 0.15rem;
+    }
+    .hero-stat:last-child { border-right: none; }
+    .hero-stat-val {
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: 2rem;
+      color: var(--orange);
+      line-height: 1;
+    }
+    .hero-stat-lbl {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: rgba(255,255,255,0.5);
+    }
+
+    /* ===== BUTTONS ===== */
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--orange);
+      color: var(--black);
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 0.95rem;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      padding: 0.875rem 2rem;
+      border-radius: var(--radius);
+      transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
+    }
+    .btn-primary:hover {
+      background: var(--orange-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(245,146,10,0.35);
+    }
+
+    .btn-outline-light {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(255,255,255,0.08);
+      color: var(--white);
+      border: 1.5px solid rgba(255,255,255,0.35);
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 0.95rem;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      padding: 0.875rem 2rem;
+      border-radius: var(--radius);
+      transition: background 0.2s, border-color 0.2s, color 0.2s, transform 0.15s;
+    }
+    .btn-outline-light:hover {
+      background: var(--orange);
+      color: var(--black);
+      border-color: var(--orange);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline-dark {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: transparent;
+      color: var(--black);
+      border: 1.5px solid rgba(25,25,25,0.35);
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 0.95rem;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      padding: 0.875rem 2rem;
+      border-radius: var(--radius);
+      transition: background 0.2s, border-color 0.2s, color 0.2s, transform 0.15s;
+    }
+    .btn-outline-dark:hover {
+      background: var(--black);
+      color: var(--white);
+      border-color: var(--black);
+      transform: translateY(-2px);
+    }
+
+    /* ===== SECTION COMMONS ===== */
+    .section-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 0.78rem;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--orange);
+      margin-bottom: 0.65rem;
+    }
+    .section-label::before {
+      content: '';
+      width: 28px; height: 2px;
+      background: var(--orange);
+      flex-shrink: 0;
+    }
+    .section-label.light { color: var(--orange-light); }
+    .section-label.light::before { background: var(--orange-light); }
+    .section-label.center { justify-content: center; }
+    .section-label.center::before { display: none; }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: clamp(2.6rem, 5.5vw, 4.2rem);
+      line-height: 0.92;
+      letter-spacing: -0.01em;
+      text-transform: uppercase;
+      color: var(--black);
+    }
+    .section-title.light { color: var(--white); }
+    .section-title.center { text-align: center; }
+
+    /* ===== REVEAL ANIMATION ===== */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.75s ease, transform 0.75s ease;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ===== SOBRE ===== */
+    #sobre {
+      padding: 8rem 2rem;
+      background: var(--white);
+    }
+
+    .sobre-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6rem;
+      align-items: center;
+    }
+
+    .sobre-text .section-title { margin-bottom: 1.75rem; }
+
+    .sobre-text p {
+      font-size: 1.05rem;
+      line-height: 1.82;
+      color: var(--gray-text);
+      margin-bottom: 1.25rem;
+    }
+
+    .sobre-img-frame {
+      position: relative;
+    }
+    .sobre-img-frame::after {
+      content: '';
+      position: absolute;
+      bottom: -18px; right: -18px;
+      width: 70%; height: 70%;
+      border: 3px solid var(--orange);
+      border-radius: var(--radius);
+      z-index: 0;
+    }
+    .sobre-img-frame img {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      height: 500px;
+      object-fit: cover;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-card);
+    }
+
+    /* Sobre highlights */
+    .sobre-highlights {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      margin: 2rem 0;
+    }
+    .sobre-hl {
+      background: var(--off-white);
+      border-left: 3px solid var(--orange);
+      padding: 1rem 1.25rem;
+      border-radius: 0 var(--radius) var(--radius) 0;
+    }
+    .sobre-hl strong {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--black);
+      display: block;
+      margin-bottom: 0.2rem;
+    }
+    .sobre-hl span {
+      font-size: 0.88rem;
+      color: var(--gray-text);
+    }
+
+    /* ===== MVV ===== */
+    #mvv {
+      padding: 8rem 2rem;
+      background: var(--black);
+      position: relative;
+      overflow: hidden;
+    }
+    #mvv::before {
+      content: '';
+      position: absolute;
+      top: -100px; right: -100px;
+      width: 600px; height: 600px;
+      background: radial-gradient(circle, rgba(245,146,10,0.07) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .mvv-header {
+      text-align: center;
+      margin-bottom: 4rem;
+    }
+
+    .mvv-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.75rem;
+    }
+
+    .mvv-card {
+      background: var(--dark2);
+      border: 1px solid rgba(255,255,255,0.07);
+      border-top: 3px solid var(--orange);
+      border-radius: var(--radius);
+      padding: 2.5rem 2rem;
+      transition: transform 0.3s, border-top-color 0.3s, box-shadow 0.3s;
+      position: relative;
+      overflow: hidden;
+    }
+    .mvv-card::after {
+      content: '';
+      position: absolute;
+      bottom: -40px; right: -40px;
+      width: 120px; height: 120px;
+      background: radial-gradient(circle, rgba(245,146,10,0.08) 0%, transparent 70%);
+    }
+    .mvv-card:hover {
+      transform: translateY(-7px);
+      border-top-color: var(--orange-light);
+      box-shadow: 0 16px 40px rgba(0,0,0,0.4);
+    }
+
+    .mvv-icon {
+      width: 54px; height: 54px;
+      background: var(--orange-faint);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1.5rem;
+      font-size: 1.6rem;
+    }
+
+    .mvv-card h3 {
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: 1.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+      color: var(--white);
+      margin-bottom: 1rem;
+    }
+
+    .mvv-card p {
+      font-size: 0.95rem;
+      line-height: 1.75;
+      color: rgba(255,255,255,0.6);
+    }
+
+    .mvv-card ul li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.6rem;
+      font-size: 0.95rem;
+      line-height: 1.6;
+      color: rgba(255,255,255,0.6);
+      margin-bottom: 0.5rem;
+    }
+    .mvv-card ul li::before {
+      content: '▸';
+      color: var(--orange);
+      flex-shrink: 0;
+      margin-top: 0.1em;
+    }
+
+    /* ===== ATUACAO ===== */
+    #atuacao {
+      padding: 8rem 2rem;
+      background: var(--off-white);
+    }
+
+    .atuacao-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: 5rem;
+      align-items: center;
+    }
+
+    .atuacao-text .section-title { margin-bottom: 1.5rem; }
+    .atuacao-text p {
+      font-size: 1.05rem;
+      line-height: 1.82;
+      color: var(--gray-text);
+      margin-bottom: 1.25rem;
+    }
+
+    .atuacao-photos {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.75rem;
+    }
+    .atuacao-photo-item {
+      overflow: hidden;
+      border-radius: var(--radius);
+      position: relative;
+    }
+    .atuacao-photo-item:first-child {
+      grid-column: span 2;
+    }
+    .atuacao-photo-item img {
+      width: 100%;
+      height: 210px;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+      display: block;
+    }
+    .atuacao-photo-item:first-child img {
+      height: 280px;
+    }
+    .atuacao-photo-item:hover img { transform: scale(1.04); }
+    .atuacao-photo-item:hover .galeria-overlay { opacity: 1; }
+
+    /* ===== PRODUTOS ===== */
+    #produtos {
+      padding: 8rem 2rem;
+      background: var(--white);
+    }
+
+    .produtos-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      margin-bottom: 3.5rem;
+      gap: 2rem;
+    }
+
+    .produtos-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.5rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .produto-card {
+      background: var(--black);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .produto-card:hover {
+      transform: translateY(-8px);
+      box-shadow: var(--shadow-dark);
+    }
+
+    .produto-card-thumb {
+      height: 215px;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+    .produto-card-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+    .produto-card:hover .produto-card-thumb img { transform: scale(1.08); }
+
+    .produto-card-body {
+      padding: 1.5rem;
+      flex: 1;
+    }
+    .produto-badge {
+      display: inline-block;
+      background: rgba(245,146,10,0.18);
+      color: var(--orange);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 0.2rem 0.7rem;
+      border-radius: 2px;
+      margin-bottom: 0.8rem;
+    }
+    .produto-card h3 {
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: 1.35rem;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+      color: var(--white);
+      margin-bottom: 0.6rem;
+    }
+    .produto-card p {
+      font-size: 0.88rem;
+      line-height: 1.65;
+      color: rgba(255,255,255,0.52);
+    }
+
+    .produto-card-foot {
+      padding: 1rem 1.5rem;
+      border-top: 1px solid rgba(255,255,255,0.08);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--orange);
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 0.8rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      transition: color 0.2s;
+    }
+    .produto-card:hover .produto-card-foot { color: var(--orange-light); }
+
+    /* Suporte banner */
+    .suporte-banner {
+      background: var(--black);
+      border-radius: var(--radius);
+      padding: 2.5rem 3rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+    }
+    .suporte-banner h3 {
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: 1.9rem;
+      text-transform: uppercase;
+      color: var(--white);
+      margin-bottom: 0.4rem;
+    }
+    .suporte-banner p {
+      font-size: 0.95rem;
+      color: rgba(255,255,255,0.5);
+    }
+
+    /* ===== GALERIA ===== */
+    #galeria {
+      padding: 8rem 2rem;
+      background: var(--dark);
+    }
+
+    .galeria-header {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    .galeria-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      grid-auto-rows: 200px;
+      gap: 8px;
+    }
+
+    .galeria-item {
+      overflow: hidden;
+      border-radius: 4px;
+      position: relative;
+      cursor: pointer;
+    }
+    .galeria-item:nth-child(1) {
+      grid-column: span 2;
+      grid-row: span 2;
+    }
+    .galeria-item:nth-child(7) {
+      grid-column: span 2;
+    }
+
+    .galeria-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+    .galeria-item:hover img { transform: scale(1.08); }
+
+    .galeria-overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(245,146,10,0.75);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      transition: opacity 0.3s;
+    }
+    .galeria-item:hover .galeria-overlay { opacity: 1; }
+    .galeria-overlay svg {
+      width: 40px; height: 40px;
+      color: var(--white);
+    }
+
+    /* ===== PARCEIROS ===== */
+    #parceiros {
+      padding: 5rem 2rem;
+      background: var(--off-white);
+      border-top: 1px solid var(--gray-border);
+    }
+    .parceiros-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 3rem;
+      flex-wrap: wrap;
+    }
+    .parceiros-label {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 0.78rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gray-text);
+      white-space: nowrap;
+    }
+    .parceiros-logos {
+      display: flex;
+      align-items: center;
+      gap: 3rem;
+      flex-wrap: wrap;
+    }
+    .parceiro-logo {
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: 1.5rem;
+      letter-spacing: 0.05em;
+      color: rgba(25,25,25,0.35);
+      text-transform: uppercase;
+      transition: color 0.2s;
+    }
+    .parceiro-logo:hover { color: var(--orange); }
+
+    /* ===== CONTATO ===== */
+    #contato {
+      padding: 8rem 2rem;
+      background: var(--white);
+    }
+
+    .contato-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.4fr;
+      gap: 5rem;
+    }
+
+    .contato-info .section-title { margin-bottom: 2.5rem; }
+
+    .contato-item {
+      display: flex;
+      gap: 1.1rem;
+      align-items: flex-start;
+      margin-bottom: 2rem;
+    }
+    .contato-icon-box {
+      width: 46px; height: 46px;
+      background: var(--orange);
+      border-radius: var(--radius);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-size: 1.2rem;
+    }
+    .contato-item-text h4 {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gray-text);
+      margin-bottom: 0.3rem;
+    }
+    .contato-item-text p,
+    .contato-item-text a {
+      font-size: 1rem;
+      color: var(--black);
+      font-weight: 500;
+      line-height: 1.5;
+      transition: color 0.2s;
+    }
+    .contato-item-text a:hover { color: var(--orange); }
+
+    .contato-cta {
+      margin-top: 2.5rem;
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .map-box {
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-card);
+      height: 100%;
+      min-height: 480px;
+      border: 1px solid var(--gray-border);
+    }
+    .map-box iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      min-height: 480px;
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      background: var(--black);
+      border-top: 3px solid var(--orange);
+      padding: 5rem 2rem 2rem;
+    }
+
+    .footer-grid {
+      max-width: 1240px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1.2fr;
+      gap: 3rem;
+      margin-bottom: 3.5rem;
+    }
+
+    .footer-brand .brand-logo {
+      height: 58px;
+      margin-bottom: 1.5rem;
+      border-radius: 12px;
+    }
+    .footer-brand p {
+      font-size: 0.9rem;
+      line-height: 1.75;
+      color: rgba(255,255,255,0.45);
+      max-width: 275px;
+    }
+    .footer-cnpj {
+      font-size: 0.8rem;
+      color: rgba(255,255,255,0.3);
+      margin-top: 0.75rem;
+    }
+
+    .footer-social {
+      display: flex;
+      gap: 0.6rem;
+      margin-top: 1.5rem;
+    }
+    .footer-social a {
+      width: 38px; height: 38px;
+      background: rgba(255,255,255,0.07);
+      border-radius: var(--radius);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: rgba(255,255,255,0.6);
+      transition: background 0.2s, color 0.2s;
+    }
+    .footer-social a:hover { background: var(--orange); color: var(--black); }
+
+    .footer-col h4 {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 0.78rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.9);
+      margin-bottom: 1.25rem;
+    }
+    .footer-col ul li { margin-bottom: 0.55rem; }
+    .footer-col ul li a {
+      font-size: 0.9rem;
+      color: rgba(255,255,255,0.45);
+      transition: color 0.2s;
+    }
+    .footer-col ul li a:hover { color: var(--orange); }
+
+    .footer-col p {
+      font-size: 0.9rem;
+      line-height: 1.7;
+      color: rgba(255,255,255,0.45);
+    }
+
+    .footer-divider {
+      max-width: 1240px;
+      margin: 0 auto;
+      height: 1px;
+      background: rgba(255,255,255,0.07);
+      margin-bottom: 2rem;
+    }
+
+    .footer-bottom {
+      max-width: 1240px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    .footer-bottom p {
+      font-size: 0.82rem;
+      color: rgba(255,255,255,0.3);
+    }
+
+    /* ===== WHATSAPP FLOAT ===== */
+    .wa-float {
+      position: fixed;
+      bottom: 1.75rem;
+      right: 1.75rem;
+      z-index: 9990;
+    }
+    .wa-float a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 60px; height: 60px;
+      background: #25D366;
+      border-radius: 50%;
+      box-shadow: 0 4px 18px rgba(37,211,102,0.42);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .wa-float a:hover {
+      transform: scale(1.1);
+      box-shadow: 0 6px 26px rgba(37,211,102,0.55);
+    }
+    .wa-float svg {
+      width: 32px; height: 32px;
+      fill: white;
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 1024px) {
+      .produtos-grid { grid-template-columns: repeat(2, 1fr); }
+      .footer-grid { grid-template-columns: 1fr 1fr; gap: 2.5rem; }
+      .sobre-grid { gap: 3.5rem; }
+      .atuacao-grid { gap: 3rem; }
+    }
+
+    @media (max-width: 768px) {
+      .header-nav { display: none; }
+      .hamburger { display: flex; }
+
+      .sobre-grid {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+      }
+      .sobre-img-frame { order: -1; }
+      .sobre-img-frame img { height: 300px; }
+
+      .mvv-grid { grid-template-columns: 1fr; }
+      .atuacao-grid { grid-template-columns: 1fr; }
+      .contato-grid { grid-template-columns: 1fr; }
+      .produtos-grid { grid-template-columns: repeat(2, 1fr); }
+
+      .galeria-grid {
+        grid-template-columns: repeat(2, 1fr);
+        grid-auto-rows: 160px;
+      }
+      .galeria-item:nth-child(7) { grid-column: span 1; }
+
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+
+      .hero-stats { display: none; }
+      .produtos-header { flex-direction: column; align-items: flex-start; }
+      .suporte-banner { padding: 2rem; }
+    }
+
+    @media (max-width: 480px) {
+      #sobre, #mvv, #atuacao, #produtos, #galeria, #contato { padding: 5rem 1.25rem; }
+      .produtos-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; }
+      .footer-bottom { flex-direction: column; text-align: center; }
+      .sobre-highlights { grid-template-columns: 1fr; }
+      .hero-btns { flex-direction: column; }
+      .hero-btns .btn-primary,
+      .hero-btns .btn-outline-light { width: 100%; justify-content: center; }
+    }
+
+    /* ===== LIGHTBOX ===== */
+    .lb-trigger {
+      cursor: zoom-in;
+      position: relative;
+    }
+    .lb-trigger::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: rgba(245,146,10,0) ;
+      transition: background 0.25s;
+      pointer-events: none;
+    }
+    .lb-trigger:hover::after {
+      background: rgba(245,146,10,0.15);
+    }
+
+    #lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background: rgba(0,0,0,0.93);
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+    }
+    #lightbox.open { display: flex; }
+
+    .lb-inner {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      max-width: 92vw;
+      max-height: 92vh;
+    }
+
+    .lb-img-wrap {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    #lb-img {
+      max-width: min(90vw, 900px);
+      max-height: 80vh;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      border-radius: 4px;
+      display: block;
+      transition: opacity 0.2s ease;
+    }
+    #lb-img.loading { opacity: 0.3; }
+
+    .lb-caption {
+      margin-top: 1rem;
+      font-size: 0.9rem;
+      color: rgba(255,255,255,0.65);
+      text-align: center;
+      max-width: 640px;
+      font-family: var(--font-body);
+    }
+
+    .lb-counter {
+      font-family: var(--font-display);
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      color: var(--orange);
+      margin-top: 0.5rem;
+      text-align: center;
+    }
+
+    .lb-btn {
+      position: fixed;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 52px; height: 52px;
+      background: rgba(255,255,255,0.1);
+      border: 1.5px solid rgba(255,255,255,0.25);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--white);
+      cursor: pointer;
+      transition: background 0.2s, border-color 0.2s, transform 0.15s;
+      z-index: 10001;
+    }
+    .lb-btn:hover {
+      background: var(--orange);
+      border-color: var(--orange);
+      color: var(--black);
+      transform: translateY(-50%) scale(1.08);
+    }
+    #lb-prev { left: 1.25rem; }
+    #lb-next { right: 1.25rem; }
+
+    #lb-close {
+      position: fixed;
+      top: 1.25rem;
+      right: 1.25rem;
+      width: 44px; height: 44px;
+      background: rgba(255,255,255,0.1);
+      border: 1.5px solid rgba(255,255,255,0.25);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--white);
+      cursor: pointer;
+      transition: background 0.2s, border-color 0.2s;
+      z-index: 10001;
+    }
+    #lb-close:hover {
+      background: rgba(255,255,255,0.2);
+      border-color: rgba(255,255,255,0.5);
+    }
+
+    @media (max-width: 600px) {
+      #lb-prev { left: 0.5rem; }
+      #lb-next { right: 0.5rem; }
+      .lb-btn { width: 42px; height: 42px; }
+      #lb-img { max-height: 70vh; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header id="site-header" role="banner">
+    <div class="header-inner">
+      <a href="#hero" class="header-logo" aria-label="Bombana Soluções — página inicial">
+        <img
+          src="logo-fundo.png"
+          alt="Bombana Soluções Agro &amp; Pet"
+        />
+      </a>
+
+      <nav class="header-nav" aria-label="Navegação principal">
+        <ul>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#produtos">Produtos</a></li>
+          <li><a href="#galeria">Galeria</a></li>
+          <li><a href="#contato">Contato</a></li>
+          <li>
+            <a
+              href="https://wa.me/5554996272673"
+              class="nav-cta"
+              target="_blank"
+              rel="noopener noreferrer"
+            >Fale conosco</a>
+          </li>
+        </ul>
+      </nav>
+
+      <button
+        class="hamburger"
+        id="hamburger-btn"
+        aria-label="Abrir menu"
+        aria-expanded="false"
+        aria-controls="mobile-nav"
+      >
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile nav -->
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Navegação mobile">
+    <a href="#sobre"    onclick="closeMobileNav()">Sobre</a>
+    <a href="#produtos" onclick="closeMobileNav()">Produtos</a>
+    <a href="#galeria"  onclick="closeMobileNav()">Galeria</a>
+    <a href="#contato"  onclick="closeMobileNav()">Contato</a>
+    <a href="https://wa.me/5554996272673" target="_blank" rel="noopener noreferrer">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="vertical-align:middle;margin-right:4px"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      WhatsApp
+    </a>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section id="hero" aria-label="Seção inicial">
+    <div class="hero-bg-img" role="presentation" aria-hidden="true"></div>
+    <div class="hero-gradient" aria-hidden="true"></div>
+    <div class="hero-accent"  aria-hidden="true"></div>
+    <div class="hero-bar"     aria-hidden="true"></div>
+
+    <div class="hero-content container">
+      <p class="hero-eyebrow">Soluções completas para o campo</p>
+      <h1>Bombana<em>Soluções</em></h1>
+      <p class="hero-desc">
+        Distribuição de cercas elétricas rurais com qualidade, tecnologia e suporte técnico.
+        Proteja seu patrimônio com eficiência.
+      </p>
+      <div class="hero-btns">
+        <a href="#produtos" class="btn-primary">
+          Ver produtos
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="https://wa.me/5554996272673" class="btn-outline-light" target="_blank" rel="noopener noreferrer">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          WhatsApp
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-stats" aria-hidden="true">
+      <div class="hero-stats-inner">
+        <div class="hero-stat">
+          <span class="hero-stat-val">B2B</span>
+          <span class="hero-stat-lbl">Atendimento especializado</span>
+        </div>
+        <div class="hero-stat">
+          <span class="hero-stat-val">Agro</span>
+          <span class="hero-stat-lbl">Foco no produtor rural</span>
+        </div>
+        <div class="hero-stat">
+          <span class="hero-stat-val">Pampeano</span>
+          <span class="hero-stat-lbl">Parceiro oficial</span>
+        </div>
+        <div class="hero-stat">
+          <span class="hero-stat-val">RS</span>
+          <span class="hero-stat-lbl">Base em Trindade do Sul</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SOBRE ===== -->
+  <section id="sobre" aria-labelledby="sobre-titulo">
+    <div class="container">
+      <div class="sobre-grid">
+        <div class="sobre-text reveal">
+          <p class="section-label">Quem somos</p>
+          <h2 class="section-title" id="sobre-titulo">Sobre a<br/>Bombana</h2>
+
+          <p>
+            A Bombana Soluções Agro &amp; Pet Ltda nasceu com o propósito de atender o produtor rural com
+            soluções eficientes e acessíveis em cercas elétricas.
+          </p>
+          <p>
+            Com forte atuação no mercado B2B, nos especializamos na distribuição de equipamentos e
+            acessórios, levando tecnologia, segurança e praticidade para o campo.
+          </p>
+          <p>
+            Construímos parcerias sólidas com fabricantes reconhecidos, como a Pampeano, expandindo
+            nossa atuação para diferentes regiões do Brasil, sempre prezando pelo atendimento próximo,
+            confiança e suporte ao cliente.
+          </p>
+
+          <div class="sobre-highlights">
+            <div class="sobre-hl">
+              <strong>Distribuidora B2B</strong>
+              <span>Agropecuárias e revendas</span>
+            </div>
+            <div class="sobre-hl">
+              <strong>Parceiro Pampeano</strong>
+              <span>Produtos certificados</span>
+            </div>
+            <div class="sobre-hl">
+              <strong>Suporte técnico</strong>
+              <span>Orientação na instalação</span>
+            </div>
+            <div class="sobre-hl">
+              <strong>Todo o Brasil</strong>
+              <span>Distribuição nacional</span>
+            </div>
+          </div>
+
+          <a href="#contato" class="btn-primary">Entre em contato</a>
+        </div>
+
+        <div class="sobre-img-frame reveal" style="transition-delay:.2s">
+          <img
+            src="Bombana%20Solues%20Agro%20e%20Pet%20Ltda_midias/midia_9.jpg"
+            alt="Equipe Bombana Soluções em reunião de treinamento sobre produtos de cerca elétrica"
+            loading="lazy"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MVV ===== -->
+  <section id="mvv" aria-labelledby="mvv-titulo">
+    <div class="container">
+      <div class="mvv-header reveal">
+        <p class="section-label light center">Nossa essência</p>
+        <h2 class="section-title light center" id="mvv-titulo">Missão, visão e valores</h2>
+      </div>
+
+      <div class="mvv-grid">
+        <div class="mvv-card reveal" style="transition-delay:.1s">
+          <div class="mvv-icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+          </div>
+          <h3>Missão</h3>
+          <p>
+            Levar soluções completas em cercas elétricas rurais com qualidade, confiança e suporte
+            técnico, ajudando o produtor a proteger seu patrimônio e aumentar sua produtividade.
+          </p>
+        </div>
+
+        <div class="mvv-card reveal" style="transition-delay:.2s">
+          <div class="mvv-icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2z"/><path d="M12 8l4 4-4 4M8 12h8"/></svg>
+          </div>
+          <h3>Visão</h3>
+          <p>
+            Ser referência em distribuição de cercas elétricas no Brasil, reconhecida pela
+            proximidade com o cliente, agilidade no atendimento e excelência nos produtos.
+          </p>
+        </div>
+
+        <div class="mvv-card reveal" style="transition-delay:.3s">
+          <div class="mvv-icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          </div>
+          <h3>Valores</h3>
+          <ul>
+            <li>Compromisso com o cliente</li>
+            <li>Transparência e honestidade</li>
+            <li>Qualidade acima de tudo</li>
+            <li>Parceria com clientes e fornecedores</li>
+            <li>Foco em resultado</li>
+            <li>Respeito ao campo e a quem vive dele</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ATUAÇÃO ===== -->
+  <section id="atuacao" aria-labelledby="atuacao-titulo">
+    <div class="container">
+      <div class="atuacao-grid">
+        <div class="atuacao-text reveal">
+          <p class="section-label">Mercado de atuação</p>
+          <h2 class="section-title" id="atuacao-titulo">Presença<br/>em todo o Brasil</h2>
+
+          <p>
+            Atuamos no mercado agropecuário com foco na distribuição de soluções em cercas elétricas
+            rurais, atendendo agropecuárias e revendas em diversas regiões do Brasil.
+          </p>
+          <p>
+            Levamos produtos de alta qualidade, tecnologia e suporte técnico, ajudando o produtor
+            rural a proteger seu patrimônio com eficiência e tranquilidade.
+          </p>
+
+          <div style="margin-top:2rem">
+            <a href="https://wa.me/5554996272673" class="btn-primary" target="_blank" rel="noopener noreferrer">
+              Seja um revendedor
+            </a>
+          </div>
+        </div>
+
+        <div class="atuacao-photos reveal" style="transition-delay:.2s">
+          <div class="atuacao-photo-item lb-trigger"
+               data-lb-src="Bombana%20Solues%20Agro%20e%20Pet%20Ltda_midias/midia_1.jpg"
+               data-lb-caption="Cerca elétrica rural instalada com sinalização Pampeano"
+               data-lb-group="atuacao"
+               role="button" tabindex="0" aria-label="Ampliar foto 1 do mercado de atuação">
+            <img
+              src="Bombana%20Solues%20Agro%20e%20Pet%20Ltda_midias/midia_1.jpg"
+              alt="Cerca elétrica rural instalada com sinalização Pampeano"
+              loading="lazy"
+            />
+            <div class="galeria-overlay" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+            </div>
+          </div>
+          <div class="atuacao-photo-item lb-trigger"
+               data-lb-src="Bombana%20Solues%20Agro%20e%20Pet%20Ltda_midias/midia_4.jpg"
+               data-lb-caption="Representante Bombana em stand Pampeano numa feira agropecuária"
+               data-lb-group="atuacao"
+               role="button" tabindex="0" aria-label="Ampliar foto 2 do mercado de atuação">
+            <img
+              src="Bombana%20Solues%20Agro%20e%20Pet%20Ltda_midias/midia_4.jpg"
+              alt="Representante Bombana em stand Pampeano numa feira agropecuária"
+              loading="lazy"
+            />
+            <div class="galeria-overlay" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+            </div>
+          </div>
+          <div class="atuacao-photo-item lb-trigger"
+               data-lb-src="Bombana%20Solues%20Agro%20e%20Pet%20Ltda_midias/midia_5.jpg"
+               data-lb-caption="Produtos Pampeano expostos em evento agropecuário — eletrificadores e ferrão de choque"
+               data-lb-group="atuacao"
+               role="button" tabindex="0" aria-label="Ampliar foto 3 do mercado de atuação">
+            <img
+              src="Bombana%20Solues%20Agro%20e%20Pet%20Ltda_midias/midia_5.jpg"
+              alt="Produtos Pampeano expostos em evento agropecuário — eletrificadores e ferrão de choque"
+              loading="lazy"
+            />
+            <div class="galeria-overlay" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRODUTOS ===== -->
+  <section id="produtos" aria-labelledby="produtos-titulo">
+    <div class="container">
+      <div class="produtos-header">
+        <div>
+          <p class="section-label">O que distribuímos</p>
+          <h2 class="section-title" id="produtos-titulo">Nossos<br/>produtos</h2>
+        </div>
+        <a href="https://wa.me/5554996272673" class="btn-outline-dark" target="_blank" rel="noopener noreferrer">
+          Solicitar orçamento
+        </a>
+      </div>
+
+      <div class="produtos-grid">
+
+        <!-- Eletrificadores -->
+        <div class="produto-card reveal">
+          <div class="produto-card-thumb lb-trigger"
+               data-lb-src="Bombana%20Solues%20Agro%20e%20Pet%20Ltda_midias/midia_13.jpg"
+               data-lb-caption="Eletrificador de cerca Pampeano PB14400 — 14,4 joules, 400 km"
+               data-lb-group="produtos"
+               role="button" tabindex="0" aria-label="Ampliar imagem: Eletrificadores">
+            <img
+              src="Bombana%20Solues%20Agro%20e%20Pet%20Ltda_midias/midia_13.jpg"
+              alt="Eletrificador de cerca Pampeano modelo PB14400 — 14,4 joules, 400 km"
+              loading="lazy"
+            />
+          </div>
+          <div class="produto-card-body">
+            <span class="produto-badge">Linha principal</span>
+            <h3>Eletrificadores</h3>
+            <p>Alta potência para cercas de grande extensão. Proteção eficiente do rebanho e das pastagens.</p>
+          </div>
+          <a href="https://wa.me/5554996272673" class="produto-card-foot" target="_blank" rel="noopener noreferrer" aria-label="Pedir informações sobre eletrificadores">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            Solicitar informações
+          </a>
+        </div>
+
+        <!-- Eletrificadores Solares -->
+        <div class="produto-card reveal" style="transition-delay:.1s">
+          <div class="produto-card-thumb lb-trigger"
+               data-lb-src="Bombana%20Solues%20Agro%20e%20Pet%20Ltda_midias/midia_2.jpg"
+               data-lb-caption="Eletrificadores solares Pampeano com painel fotovoltaico"
+               data-lb-group="produtos"
+               role="button" tabindex="0" aria-label="Ampliar imagem: Eletrificadores solares">
+            <img
+              src="Bombana%20Solues%20Agro%20e%20Pet%20Ltda_midias/midia_2.jpg"
+              alt="Eletrificadores solares Pampeano com painel fotovoltaico em loja agropecuária"
+              loading="lazy"
+            />
+          </div>
+          <div class="produto-card-body">
+            <span class="produto-badge">Energia solar</span>
+            <h3>Eletrificadores solares</h3>
+            <p>Tecnologia solar para áreas remotas sem acesso à rede elétrica. Eficiência e sustentabilidade no campo.</p>
+          </div>
+          <a href="https://wa.me/5554996272673" class="produto-card-foot" target="_blank" rel="noopener noreferrer" aria-label="Pedir informações sobre eletrificadores solares">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            Solicitar informações
+          </a>
+        </div>
+
+        <!-- Isoladores -->
+        <div class="produto-card reveal" style="transition-delay:.2s">
+          <div class="produto-card-thumb lb-trigger"
+               data-lb-src="Bombana%20Solues%20Agro%20e%20Pet%20Ltda_midias/midia_10.jpg"
+               data-lb-caption="Vareta de fibra de vidro 1,20m com isoladores e clipe plástico"
+               data-lb-group="produtos"
+               role="button" tabindex="0" aria-label="Ampliar imagem: Isoladores">
+            <img
+              src="Bombana%20Solues%20Agro%20e%20Pet%20Ltda_midias/midia_10.jpg"
+              alt="Vareta de fibra de vidro 1,20m com isoladores e clipe plástico para cerca elétrica"
+              loading="lazy"
+            />
+          </div>
+          <div class="produto-card-body">
+            <span class="produto-badge">Acessórios</span>
+            <h3>Isoladores</h3>
+            <p>Linha completa de isoladores e acessórios para cerca elétrica. Durabilidade e segurança para instalações eficientes.</p>
+          </div>
+          <a href="https://wa.me/5554996272673" class="produto-card-foot" target="_blank" rel="noopener noreferrer" aria-label="Pedir informações sobre isoladores">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            Solicitar informações
+          </a>
+        </div>
+
+        <!-- Ferrão de Choque -->
+        <div class="produto-card reveal" style="transition-delay:.3s">
+          <div class="produto-card-thumb lb-trigger"
+               data-lb-src="Bombana%20Solues%20Agro%20e%20Pet%20Ltda_midias/midia_6.jpg"
+               data-lb-caption="Ferrão de choque Pampeano e painel solar"
+               data-lb-group="produtos"
+               role="button" tabindex="0" aria-label="Ampliar imagem: Ferrão de choque">
+            <img
+              src="Bombana%20Solues%20Agro%20e%20Pet%20Ltda_midias/midia_6.jpg"
+              alt="Ferrão de choque Pampeano e painel solar em prateleira de agropecuária"
+              loading="lazy"
+            />
+          </div>
+          <div class="produto-card-body">
+            <span class="produto-badge">Manejo</span>
+            <h3>Ferrão de choque</h3>
+            <p>Ferrão para manejo seguro e eficiente do rebanho. Praticidade no dia a dia da propriedade rural.</p>
+          </div>
+          <a href="https://wa.me/5554996272673" class="produto-card-foot" target="_blank" rel="noopener noreferrer" aria-label="Pedir informações sobre ferrão de choque">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            Solicitar informações
+          </a>
+        </div>
+
+      </div><!-- /produtos-grid -->
+
+      <!-- Suporte técnico banner -->
+      <div class="suporte-banner reveal">
+        <div>
+          <h3>Suporte técnico para instalação</h3>
+          <p>Conte com nossa equipe especializada para orientação e suporte completo na instalação das suas cercas elétricas.</p>
+        </div>
+        <a href="https://wa.me/5554996272673" class="btn-primary" target="_blank" rel="noopener noreferrer" style="white-space:nowrap">
+          Falar com especialista
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== GALERIA ===== -->
+  <section id="galeria" aria-labelledby="galeria-titulo">
+    <div class="container">
+      <div class="galeria-header reveal">
+        <p class="section-label light center">Nosso trabalho</p>
+        <h2 class="section-title light center" id="galeria-titulo">Galeria</h2>
+      </div>
+
+      <div class="galeria-grid">
+
+        <div class="galeria-item lb-trigger reveal"
+             data-lb-src="Bombana%20Solues%20Agro%20e%20Pet%20Ltda_midias/midia_3.jpg"
+             data-lb-caption="Prateleiras da loja com produtos Pampeano — eletrificadores e acessórios para cerca elétrica"
+             data-lb-group="galeria"
+             role="button" tabindex="0" aria-label="Ampliar foto 1 da galeria">
+          <img src="Bombana%20Solues%20Agro%20e%20Pet%20Ltda_midias/midia_3.jpg" alt="Prateleiras da loja com produtos Pampeano — eletrificadores e acessórios para cerca elétrica" loading="lazy" />
+          <div class="galeria-overlay" aria-hidden="true">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+          </div>
+        </div>
+
+        <div class="galeria-item lb-trigger reveal" style="transition-delay:.05s"
+             data-lb-src="Bombana%20Solues%20Agro%20e%20Pet%20Ltda_midias/midia_7.jpg"
+             data-lb-caption="Gondola de agropecuária com eletroplástico Pampeano e acessórios para cerca"
+             data-lb-group="galeria"
+             role="button" tabindex="0" aria-label="Ampliar foto 2 da galeria">
+          <img src="Bombana%20Solues%20Agro%20e%20Pet%20Ltda_midias/midia_7.jpg" alt="Gondola de agropecuária com eletroplástico Pampeano e acessórios para cerca" loading="lazy" />
+          <div class="galeria-overlay" aria-hidden="true">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+          </div>
+        </div>
+
+        <div class="galeria-item lb-trigger reveal" style="transition-delay:.1s"
+             data-lb-src="Bombana%20Solues%20Agro%20e%20Pet%20Ltda_midias/midia_8.jpg"
+             data-lb-caption="Produtos Pampeano em demonstração técnica — eletrificador e isoladores"
+             data-lb-group="galeria"
+             role="button" tabindex="0" aria-label="Ampliar foto 3 da galeria">
+          <img src="Bombana%20Solues%20Agro%20e%20Pet%20Ltda_midias/midia_8.jpg" alt="Mesa com produtos Pampeano para demonstração técnica — eletrificador e isoladores" loading="lazy" />
+          <div class="galeria-overlay" aria-hidden="true">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+          </div>
+        </div>
+
+        <div class="galeria-item lb-trigger reveal" style="transition-delay:.15s"
+             data-lb-src="Bombana%20Solues%20Agro%20e%20Pet%20Ltda_midias/midia_11.jpg"
+             data-lb-caption="Exposição de eletrificadores Pampeano em evento agropecuário"
+             data-lb-group="galeria"
+             role="button" tabindex="0" aria-label="Ampliar foto 4 da galeria">
+          <img src="Bombana%20Solues%20Agro%20e%20Pet%20Ltda_midias/midia_11.jpg" alt="Exposição de eletrificadores Pampeano em evento agropecuário" loading="lazy" />
+          <div class="galeria-overlay" aria-hidden="true">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+          </div>
+        </div>
+
+        <div class="galeria-item lb-trigger reveal" style="transition-delay:.2s"
+             data-lb-src="Bombana%20Solues%20Agro%20e%20Pet%20Ltda_midias/midia_12.jpg"
+             data-lb-caption="Produtos para cerca elétrica distribuídos em loja agropecuária parceira"
+             data-lb-group="galeria"
+             role="button" tabindex="0" aria-label="Ampliar foto 5 da galeria">
+          <img src="Bombana%20Solues%20Agro%20e%20Pet%20Ltda_midias/midia_12.jpg" alt="Produtos para cerca elétrica distribuídos em loja agropecuária parceira" loading="lazy" />
+          <div class="galeria-overlay" aria-hidden="true">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+          </div>
+        </div>
+
+        <div class="galeria-item lb-trigger reveal" style="transition-delay:.25s"
+             data-lb-src="Bombana%20Solues%20Agro%20e%20Pet%20Ltda_midias/midia_14.jpg"
+             data-lb-caption="Eletrificador de cerca Pampeano PB12600 — 12,6 joules, 370 km"
+             data-lb-group="galeria"
+             role="button" tabindex="0" aria-label="Ampliar foto 6 da galeria">
+          <img src="Bombana%20Solues%20Agro%20e%20Pet%20Ltda_midias/midia_14.jpg" alt="Eletrificador de cerca Pampeano PB12600 — 12,6 joules, 370 km" loading="lazy" />
+          <div class="galeria-overlay" aria-hidden="true">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+          </div>
+        </div>
+
+        <div class="galeria-item lb-trigger reveal" style="transition-delay:.3s"
+             data-lb-src="Bombana%20Solues%20Agro%20e%20Pet%20Ltda_midias/midia_15.jpg"
+             data-lb-caption="Produtos de cerca elétrica Bombana Soluções — distribuição agropecuária"
+             data-lb-group="galeria"
+             role="button" tabindex="0" aria-label="Ampliar foto 7 da galeria">
+          <img src="Bombana%20Solues%20Agro%20e%20Pet%20Ltda_midias/midia_15.jpg" alt="Produtos de cerca elétrica Bombana Soluções — distribuição agropecuária" loading="lazy" />
+          <div class="galeria-overlay" aria-hidden="true">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PARCEIROS ===== -->
+  <section id="parceiros" aria-label="Parceiros">
+    <div class="container">
+      <div class="parceiros-inner reveal">
+        <p class="parceiros-label">Marcas que distribuímos</p>
+        <div class="parceiros-logos">
+          <span class="parceiro-logo">Pampeano</span>
+          <span class="parceiro-logo" style="font-size:1rem;letter-spacing:0.12em">Eletrificadores de cerca</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTATO ===== -->
+  <section id="contato" aria-labelledby="contato-titulo">
+    <div class="container">
+      <div class="contato-grid">
+
+        <div class="contato-info reveal">
+          <p class="section-label">Fale conosco</p>
+          <h2 class="section-title" id="contato-titulo">Entre em<br/>contato</h2>
+
+          <div class="contato-item">
+            <div class="contato-icon-box" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+            </div>
+            <div class="contato-item-text">
+              <h4>WhatsApp / Telefone</h4>
+              <a href="https://wa.me/5554996272673" target="_blank" rel="noopener noreferrer">(54) 9 9627-2673</a>
+            </div>
+          </div>
+
+          <div class="contato-item">
+            <div class="contato-icon-box" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div class="contato-item-text">
+              <h4>E-mail</h4>
+              <a href="mailto:lbrepresentacaoeimportacao@gmail.com">lbrepresentacaoeimportacao@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="contato-item">
+            <div class="contato-icon-box" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div class="contato-item-text">
+              <h4>Endereço</h4>
+              <p>Comunidade Linha Colônia Nova — Interior<br/>Trindade do Sul — RS</p>
+            </div>
+          </div>
+
+          <div class="contato-item">
+            <div class="contato-icon-box" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div class="contato-item-text">
+              <h4>Horário de atendimento</h4>
+              <p>Segunda a sexta, das 8h às 18h</p>
+            </div>
+          </div>
+
+          <div class="contato-item">
+            <div class="contato-icon-box" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </div>
+            <div class="contato-item-text">
+              <h4>Instagram</h4>
+              <a href="https://instagram.com/bombana_agroepet_" target="_blank" rel="noopener noreferrer">@bombana_agroepet_</a>
+            </div>
+          </div>
+
+          <div class="contato-cta">
+            <a href="https://wa.me/5554996272673" class="btn-primary" target="_blank" rel="noopener noreferrer">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              Chamar no WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <div class="map-box reveal" style="transition-delay:.2s">
+          <iframe
+            src="https://www.google.com/maps?q=Trindade+do+Sul,+Rio+Grande+do+Sul,+Brasil&output=embed"
+            title="Localização Bombana Soluções — Trindade do Sul, RS"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen
+          ></iframe>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer role="contentinfo">
+    <div class="footer-grid">
+
+      <div class="footer-brand">
+        <img
+          class="brand-logo"
+          src="logo-fundo.png"
+          alt="Bombana Soluções Agro &amp; Pet"
+        />
+        <p>
+          Soluções completas para o campo. Distribuição de cercas elétricas rurais com qualidade,
+          tecnologia e suporte técnico.
+        </p>
+        <p class="footer-cnpj">CNPJ: 53.665.256/0001-84</p>
+
+        <div class="footer-social">
+          <a href="https://instagram.com/bombana_agroepet_" target="_blank" rel="noopener noreferrer" aria-label="Instagram da Bombana Soluções">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </a>
+          <a href="https://wa.me/5554996272673" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp da Bombana Soluções">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="#hero">Início</a></li>
+          <li><a href="#sobre">Sobre nós</a></li>
+          <li><a href="#produtos">Produtos</a></li>
+          <li><a href="#galeria">Galeria</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Produtos</h4>
+        <ul>
+          <li><a href="#produtos">Eletrificadores</a></li>
+          <li><a href="#produtos">Eletrificadores solares</a></li>
+          <li><a href="#produtos">Isoladores</a></li>
+          <li><a href="#produtos">Ferrão de choque</a></li>
+          <li><a href="#produtos">Suporte técnico</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contato</h4>
+        <p>(54) 9 9627-2673</p>
+        <p style="margin-top:.5rem;word-break:break-word">lbrepresentacaoeimportacao<br/>@gmail.com</p>
+        <p style="margin-top:.5rem">Trindade do Sul — RS</p>
+        <p style="margin-top:.5rem">Seg. a sex., 8h às 18h</p>
+      </div>
+
+    </div>
+
+    <div class="footer-divider"></div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Bombana Soluções Agro e Pet Ltda. CNPJ: 53.665.256/0001-84. Todos os direitos reservados.</p>
+      <p>Trindade do Sul — Rio Grande do Sul, Brasil</p>
+    </div>
+  </footer>
+
+  <!-- Rodapé MonteSite — Atualização Automática -->
+  <div id="montesite-footer-badge"></div>
+  <script src="https://vaabpicspdbolvutnscp.supabase.co/functions/v1/get-footer-iframe"></script>
+
+  <!-- WhatsApp float -->
+  <div class="wa-float" role="complementary" aria-label="Botão de contato WhatsApp">
+    <a
+      href="https://wa.me/5554996272673"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Falar com a Bombana Soluções pelo WhatsApp"
+      title="Fale conosco pelo WhatsApp"
+    >
+      <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+      </svg>
+    </a>
+  </div>
+
+  <!-- ===== LIGHTBOX HTML ===== -->
+  <div id="lightbox" role="dialog" aria-modal="true" aria-label="Visualizador de imagem">
+    <button id="lb-close" aria-label="Fechar">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <button id="lb-prev" class="lb-btn" aria-label="Imagem anterior">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+    </button>
+    <div class="lb-inner">
+      <div class="lb-img-wrap">
+        <img id="lb-img" src="" alt="" />
+      </div>
+      <p class="lb-caption" id="lb-caption"></p>
+      <p class="lb-counter" id="lb-counter"></p>
+    </div>
+    <button id="lb-next" class="lb-btn" aria-label="Próxima imagem">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+    </button>
+  </div>
+
+  <!-- Scripts -->
+  <script>
+    (function () {
+      /* Header scroll shadow */
+      var header = document.getElementById('site-header');
+      window.addEventListener('scroll', function () {
+        header.classList.toggle('scrolled', window.scrollY > 20);
+      }, { passive: true });
+
+      /* Hamburger / mobile nav */
+      var btn = document.getElementById('hamburger-btn');
+      var nav = document.getElementById('mobile-nav');
+      btn.addEventListener('click', function () {
+        var open = btn.classList.toggle('open');
+        nav.classList.toggle('open', open);
+        btn.setAttribute('aria-expanded', String(open));
+      });
+
+      /* Close mobile nav when clicking outside */
+      document.addEventListener('click', function (e) {
+        if (!btn.contains(e.target) && !nav.contains(e.target)) {
+          closeMobileNav();
+        }
+      });
+    })();
+
+    function closeMobileNav() {
+      var btn = document.getElementById('hamburger-btn');
+      var nav = document.getElementById('mobile-nav');
+      btn.classList.remove('open');
+      nav.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+    }
+
+    /* ===== LIGHTBOX ===== */
+    (function () {
+      var lb        = document.getElementById('lightbox');
+      var lbImg     = document.getElementById('lb-img');
+      var lbCaption = document.getElementById('lb-caption');
+      var lbCounter = document.getElementById('lb-counter');
+      var lbClose   = document.getElementById('lb-close');
+      var lbPrev    = document.getElementById('lb-prev');
+      var lbNext    = document.getElementById('lb-next');
+
+      var groups = {};   /* group name → array of {src, caption, el} */
+      var current = { group: null, index: 0 };
+
+      /* Build groups from DOM */
+      function buildGroups() {
+        groups = {};
+        document.querySelectorAll('[data-lb-group]').forEach(function (el) {
+          var g = el.getAttribute('data-lb-group');
+          if (!groups[g]) groups[g] = [];
+          groups[g].push({
+            src:     el.getAttribute('data-lb-src'),
+            caption: el.getAttribute('data-lb-caption') || '',
+            el:      el
+          });
+        });
+      }
+
+      function showImage(group, index) {
+        var items = groups[group];
+        if (!items || !items.length) return;
+        index = (index + items.length) % items.length;
+        current.group = group;
+        current.index = index;
+
+        lbImg.classList.add('loading');
+        var item = items[index];
+        var tmp = new Image();
+        tmp.onload = function () {
+          lbImg.src = item.src;
+          lbImg.alt = item.caption;
+          lbImg.classList.remove('loading');
+        };
+        tmp.src = item.src;
+
+        lbCaption.textContent = item.caption;
+        lbCounter.textContent = (index + 1) + ' / ' + items.length;
+
+        /* Show/hide arrows */
+        lbPrev.style.display = items.length > 1 ? 'flex' : 'none';
+        lbNext.style.display = items.length > 1 ? 'flex' : 'none';
+      }
+
+      function openLightbox(group, index) {
+        lb.classList.add('open');
+        document.body.style.overflow = 'hidden';
+        showImage(group, index);
+        lbClose.focus();
+      }
+
+      function closeLightbox() {
+        lb.classList.remove('open');
+        document.body.style.overflow = '';
+        lbImg.src = '';
+      }
+
+      /* Click triggers */
+      document.addEventListener('click', function (e) {
+        var trigger = e.target.closest('[data-lb-group]');
+        if (trigger) {
+          buildGroups();
+          var group = trigger.getAttribute('data-lb-group');
+          var items = groups[group] || [];
+          var index = items.indexOf(
+            items.find(function (it) { return it.el === trigger; })
+          );
+          openLightbox(group, Math.max(0, index));
+          return;
+        }
+        /* Click on overlay (not on image or buttons) */
+        if (e.target === lb) closeLightbox();
+      });
+
+      /* Keyboard on triggers */
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' || e.key === ' ') {
+          var trigger = document.activeElement && document.activeElement.closest('[data-lb-group]');
+          if (trigger) {
+            e.preventDefault();
+            buildGroups();
+            var group = trigger.getAttribute('data-lb-group');
+            var items = groups[group] || [];
+            var index = items.indexOf(
+              items.find(function (it) { return it.el === trigger; })
+            );
+            openLightbox(group, Math.max(0, index));
+          }
+        }
+        if (!lb.classList.contains('open')) return;
+        if (e.key === 'Escape')     closeLightbox();
+        if (e.key === 'ArrowLeft')  showImage(current.group, current.index - 1);
+        if (e.key === 'ArrowRight') showImage(current.group, current.index + 1);
+      });
+
+      lbClose.addEventListener('click', closeLightbox);
+      lbPrev.addEventListener('click',  function () { showImage(current.group, current.index - 1); });
+      lbNext.addEventListener('click',  function () { showImage(current.group, current.index + 1); });
+    })();
+
+    /* Scroll reveal via IntersectionObserver */
+    (function () {
+      var els = document.querySelectorAll('.reveal');
+      if (!('IntersectionObserver' in window)) {
+        els.forEach(function (el) { el.classList.add('visible'); });
+        return;
+      }
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1, rootMargin: '0px 0px -36px 0px' });
+      els.forEach(function (el) { observer.observe(el); });
+    })();
+  </script>
+
+</body>
+</html>
